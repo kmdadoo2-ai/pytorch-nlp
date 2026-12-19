@@ -1,0 +1,7 @@
+GoogleNews-vectors-negative300.bin.gz
+*.bin
+*.bin.gz
+.venv/
+ted_en-20160408.xml
+IMDB Dataset.csv
+IMDb_Reviews.csv
